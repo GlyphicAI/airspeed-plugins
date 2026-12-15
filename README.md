@@ -142,8 +142,7 @@ plugin publication are separate checks. The scorecard and discovery behavior cas
 canonical call-filter path remain pending until their backend tools are deployed;
 metadata validation does not exercise them.
 
-The source is published without an open-source license. Copyright 2026 Airspeed.
-All rights reserved. Airspeed retains its branding and trademark rights.
+See [LICENSE](LICENSE) for Airspeed’s rights notice.
 
 The packaged logo is the official Airspeed dark mark on a gradient background,
 also used for the ChatGPT listing. Using it here does not grant trademark or
