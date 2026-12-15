@@ -45,6 +45,9 @@ def main() -> None:
     for field in ("name", "version", "description", "author", "homepage", "keywords"):
         if not codex.get(field) or codex[field] != claude.get(field):
             raise ValueError(f"Missing or divergent metadata: {field}")
+    privacy_url = codex.get("interface", {}).get("privacyPolicyURL")
+    if not privacy_url or privacy_url != claude.get("privacyPolicyUrl"):
+        raise ValueError("Missing or divergent metadata: privacy policy URL")
     for field in ("license", "repository"):
         if codex.get(field) != claude.get(field):
             raise ValueError(f"Divergent optional metadata: {field}")
